@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Register</h1>
+    <form id="registrationForm">
+        <div>
+            <label for="username">Username:</label>
+            <input type="text" id="name" name="username" required>
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="pw" name="password" required>
+        </div>
+        <button type="submit">Register</button>
+        
+        
+    </form>
+    <form id="login-form"> 
+            <input id="username" type="text" placeholder="Enter Username" value=""/>
+            <input id="userpw" type="password" placeholder="Enter Password" value=""/>
+            
+            <button type="submit" value="Login" onClick="check()">Login</button>
+       </form>
+
+ <form class="expensiveList" name="expensiveList">
+           
+           
+            <div class="box3">
+                <input type="text" placeholder="task name" name="description"/>
+                <input type="number" placeholder="task desc" name="Amount" />
+                <input type="radio" onchange="getdata(event) "id="exp" name="exp" value="Expenses"  checked>
+  
+            </div>
+               
+
+               
+           <div class="box1">
+            <button type="submit" class="btn-add">Add Expensive</button>
+            
+            <!-- <input type="text" name="" id="filter" value="" placeholder="income,expenses,all" onkeyup="searchitem()" > -->
+            
+ 
+<input type="radio"  onchange="getItem(event)" id="rdall" name="rdexp" value="All">
+  <label for="inc">All</label>
+        </div>
+        <div class="box3">
+            <div class="grid-container">
+            
+              <div>  <strong>Task name:</strong> <span id="expensestotal"></span></div>
+              <div> <strong>Task description:</strong>  <span id="incometotal"></span>  </div>
+              
+            </div>
+        </div>
+        </form>
+    <script src="script.js"></script>
+        <script type="text/javascript" language="javascript" src="login.js"></script>
+
+</body>
+</html>
